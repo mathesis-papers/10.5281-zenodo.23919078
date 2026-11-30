@@ -1,6 +1,7 @@
 {
   "git_blobs": {
     ".github/workflows/pages.yml": "7879724db1358178aad7e9bed326a44be44f5a6a",
+    ".mathesis/collection-history.json": "d2eaf4c3c5ef7f30a2fb46743e118cd0cb26b59a",
     ".mathesis/generated.json": "454921865fae99032013ca99d0a6078f4f12414f",
     "CHANGELOG.md": "60c64a4944750f0e9d611d06b57d29f205356526",
     "CITATION.cff": "ed5dba34f4052ac6e7bae977244c6fa8bcdd1b38",
@@ -18,6 +19,9 @@
     "site/en/index.html": "7c018dc80cd7ba7a2a878c46067e9b2272efc4cd",
     "site/index.html": "dff182041a2ff0f3d3fa999adf594026c60f2e41",
     "site/mathesis-materials.json": "614a79b0a4b6026eaba72cada3cf7f955eec3e76",
+    "site/versions/v1/publication/paper.json": "01059bf53c62f75e01b7f5c6b5a6ff932027843f",
+    "site/versions/v1/publication/paper.pdf": "7f28ad964945e20cb9dd4a4953365b1ab2dbaec2",
+    "site/versions/v1/publication/source.archive": "e25162b222b03d54bdd3a8865a3418b334452acc",
     "site/zh/index.html": "8b34e8f488e467adc109613e4844f8c51c433302",
     "source.archive": "e25162b222b03d54bdd3a8865a3418b334452acc",
     "versions/v1/.mathesis/generated.json": "d77a808ea10f817975f9dca9c725c4a7632f72f9",
@@ -34,11 +38,15 @@
     "versions/v1/manuscript/verify.py": "53c7dd795e87ff098c4ded16b59e562627514caa",
     "versions/v1/paper.json": "343813a5257ce828b83dac77ab58f3916c5ff73f",
     "versions/v1/paper.pdf": "7f28ad964945e20cb9dd4a4953365b1ab2dbaec2",
+    "versions/v1/publication/paper.json": "01059bf53c62f75e01b7f5c6b5a6ff932027843f",
+    "versions/v1/publication/paper.pdf": "7f28ad964945e20cb9dd4a4953365b1ab2dbaec2",
+    "versions/v1/publication/source.archive": "e25162b222b03d54bdd3a8865a3418b334452acc",
     "versions/v1/source.archive": "e25162b222b03d54bdd3a8865a3418b334452acc"
   },
   "schema": "mathesis.paper-collection.v1",
   "sha256": {
     ".github/workflows/pages.yml": "f15d983dcb8f324ffdedb50b05f7380e11fda8723d49b5c8f10ef0f414612372",
+    ".mathesis/collection-history.json": "b25f0297898d98da67e749adce52b032ce788e8ba492034520afc53831c2513e",
     ".mathesis/generated.json": "fcccc3f5293ae24a4d7ab1aa55da0860711244d520ec210e6133e081f8539c00",
     "CHANGELOG.md": "4f25f5aeadea01cbcdefacfd4e32bb2701ff3ffc2af75e1fbd9dedd37c9cd92f",
     "CITATION.cff": "a93d61eb51336b169ee3dc2f36466a96bda1ad7a5ed87ef5b7ca81e496517aa6",
@@ -56,6 +64,9 @@
     "site/en/index.html": "0c555c9fc7d7fcb73d7a0a2d0ca6596ccece88bf92736b1c5570476f8e142cd4",
     "site/index.html": "206b72cfd6f2446e666146f74311efed097ca4dd7865781cef3ce01a29b93735",
     "site/mathesis-materials.json": "b4a7bc86d558f158f6eed723983aebbb487a27cea59f61a076a45246127ae61e",
+    "site/versions/v1/publication/paper.json": "0944a040f18406ee64da374e6f522d5a0f2063eaaee892c50932b98e223e73c2",
+    "site/versions/v1/publication/paper.pdf": "e7e900847d74441093a70f26d84d41963a0a678e7e1f24ef198ecdc5f3425178",
+    "site/versions/v1/publication/source.archive": "c4335e273e615af20ffbd3f336bbdbb35f8fc6ce1b20713ac48000a4bd6b6ffc",
     "site/zh/index.html": "509cd8ff65865cc04d9dc68077b320930fcb5d4797631cd77f159d311a6d3092",
     "source.archive": "c4335e273e615af20ffbd3f336bbdbb35f8fc6ce1b20713ac48000a4bd6b6ffc",
     "versions/v1/.mathesis/generated.json": "3ec38e13e9825883858cc3ec65ed22bca5da91d3cea74d175049444a3c407df7",
@@ -72,6 +83,9 @@
     "versions/v1/manuscript/verify.py": "c782d680e0fcf71e28e20d93bd2b7465e85fadb104bc4cfed2d7aa2695e485dd",
     "versions/v1/paper.json": "2ff49abcae5019b57fc5ba9463044c60a3c65b73fb4173c133af8bf7333e3d5f",
     "versions/v1/paper.pdf": "e7e900847d74441093a70f26d84d41963a0a678e7e1f24ef198ecdc5f3425178",
+    "versions/v1/publication/paper.json": "0944a040f18406ee64da374e6f522d5a0f2063eaaee892c50932b98e223e73c2",
+    "versions/v1/publication/paper.pdf": "e7e900847d74441093a70f26d84d41963a0a678e7e1f24ef198ecdc5f3425178",
+    "versions/v1/publication/source.archive": "c4335e273e615af20ffbd3f336bbdbb35f8fc6ce1b20713ac48000a4bd6b6ffc",
     "versions/v1/source.archive": "c4335e273e615af20ffbd3f336bbdbb35f8fc6ce1b20713ac48000a4bd6b6ffc"
   },
   "version": 1,

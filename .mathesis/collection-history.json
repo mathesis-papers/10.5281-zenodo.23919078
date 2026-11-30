@@ -1,0 +1,25 @@
+{
+  "schema": "mathesis.collection-history.v1",
+  "sha256": {
+    "versions/v1/.mathesis/generated.json": "3ec38e13e9825883858cc3ec65ed22bca5da91d3cea74d175049444a3c407df7",
+    "versions/v1/CHANGELOG.md": "4f25f5aeadea01cbcdefacfd4e32bb2701ff3ffc2af75e1fbd9dedd37c9cd92f",
+    "versions/v1/CITATION.cff": "a93d61eb51336b169ee3dc2f36466a96bda1ad7a5ed87ef5b7ca81e496517aa6",
+    "versions/v1/CONTRIBUTING.md": "fafd66e63160b2a88f433af56d2af2b0f7bf6ed2fd417d46b54446ce07c627ff",
+    "versions/v1/LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
+    "versions/v1/README.md": "69a493ea667cdd7e8dbd8fc9c9e0b86fe6d4e0ead9ec14734e397cf6c8efd098",
+    "versions/v1/formalization/nodes.json": "42b76283af9aec45a7e9d77a539e7ef618a7f707a1c3f59ff47ee44f2617fa4f",
+    "versions/v1/manuscript/README.md": "6bec8af367caa1264243cb15c21d06d145cf0a2371b16700ad36aa0019158464",
+    "versions/v1/manuscript/metadata.json": "953f096881032c4a819433fbb1230a2340cbcedc5b074e408fc6ebf3f099d3af",
+    "versions/v1/manuscript/note.tex": "27b8d6e9e87091fc2c89a500c8c3a6c55120b2f81846bf6a725a45d040d0db78",
+    "versions/v1/manuscript/verification.json": "b5d88dca2cdf05b7dec643486f40e64bf0dad7f3dfc4ec795987527257f0b089",
+    "versions/v1/manuscript/verify.py": "c782d680e0fcf71e28e20d93bd2b7465e85fadb104bc4cfed2d7aa2695e485dd",
+    "versions/v1/paper.json": "2ff49abcae5019b57fc5ba9463044c60a3c65b73fb4173c133af8bf7333e3d5f",
+    "versions/v1/paper.pdf": "e7e900847d74441093a70f26d84d41963a0a678e7e1f24ef198ecdc5f3425178",
+    "versions/v1/publication/paper.json": "0944a040f18406ee64da374e6f522d5a0f2063eaaee892c50932b98e223e73c2",
+    "versions/v1/publication/paper.pdf": "e7e900847d74441093a70f26d84d41963a0a678e7e1f24ef198ecdc5f3425178",
+    "versions/v1/publication/source.archive": "c4335e273e615af20ffbd3f336bbdbb35f8fc6ce1b20713ac48000a4bd6b6ffc",
+    "versions/v1/source.archive": "c4335e273e615af20ffbd3f336bbdbb35f8fc6ce1b20713ac48000a4bd6b6ffc"
+  },
+  "source_commit": "db9a4e174377de7d14424fdbc2c30adf91f9383e",
+  "work": "xu-et-al-2023-noisy-ghz-witness-bound-gap"
+}
